@@ -20,7 +20,7 @@ APPI is a minimal toolkit for building modern, stateless APIs, perfect for singl
 
 
 ##### APPI does not do these things:
-- Make decisions about how you render JSON (I like Active Model Serializers)
+- Make decisions about how you render JSON (I like [Active Model Serializers](https://github.com/rails-api/active_model_serializers))
 - Take over your app like a big mud monster
 - Force you into doing anything, really
 
