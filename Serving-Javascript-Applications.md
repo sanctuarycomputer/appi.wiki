@@ -21,7 +21,7 @@ end
 ```
 
 Now when a user requests `http://yourappserver.com/about-us`, APPI will look for a Redis
-key called `frontend:current`, and serve its content as HTML Safe text.
+key called `frontend:current`, and serve its content as HTML Safe text.  It's up to you to figure out how to get it there!
 
 If you're serving the app somewhere other than root, you'll want to force a trailing
 forward slash too:
