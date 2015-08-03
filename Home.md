@@ -28,5 +28,5 @@ APPI is a minimal toolkit for building modern, stateless APIs, perfect for singl
 - [Installation](https://github.com/sanctuarycomputer/appi/wiki/Installation)
 - [Exception Handling](https://github.com/sanctuarycomputer/appi/wiki/Exception-Handling)
 - Resource Controllers (and JSON API Requests)
-- User Authentication and `@current_user`
+- [User Authentication and `@current_user`](https://github.com/sanctuarycomputer/appi/wiki/Users)
 - Javascript Application Serving via Redis
